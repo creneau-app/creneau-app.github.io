@@ -1,0 +1,117 @@
+{
+  "build": 30,
+  "version": "0.1.0",
+  "apk": "https://creneau-app.github.io/creneau-30.apk",
+  "sha256": "dd091a1ff3a29ad8c400c72761a2ee73599b3ac82e1127ceddab18c9c75fb100",
+  "size": 59934142,
+  "sha": "45e8ffd492caf5881aab37f0d075b904928757e6",
+  "desktop": {
+    "macos": {
+      "url": "https://creneau-app.github.io/creneau-30-macos.zip",
+      "sha256": "83635c4b103b53e02571174d1fa1bc7c6d9b922d07ca3f26582ff06cf2f0fa44",
+      "size": 21624349
+    },
+    "windows": {
+      "url": "https://creneau-app.github.io/creneau-30-windows.zip",
+      "sha256": "5d55b0d43e40b3b203a0ededa83f1f92cb0ebe5407160224a8b622215e1bedcb",
+      "size": 15263686
+    },
+    "linux": {
+      "url": "https://creneau-app.github.io/creneau-30-linux-x64.tar.gz",
+      "sha256": "399f61995dd1135b0e234af8ce99403ab94eea8816de2d5a63ce05596f6cbaf8",
+      "size": 12466733
+    }
+  },
+  "changes": [
+    {
+      "build": 28,
+      "notes": [
+        "Days you've already booked are marked, and the app warns before a second booking that day"
+      ]
+    },
+    {
+      "build": 27,
+      "notes": [
+        "Every day Campus opens for booking now shows, not only the next 14"
+      ]
+    },
+    {
+      "build": 26,
+      "notes": [
+        "Computers now get the update prompt: Windows and Linux install with one click"
+      ]
+    },
+    {
+      "build": 25,
+      "notes": [
+        "Canceled bookings no longer send a reminder"
+      ]
+    },
+    {
+      "build": 24,
+      "notes": [
+        "The Mac app no longer asks for your Mac password after an update"
+      ]
+    },
+    {
+      "build": 23,
+      "notes": [
+        "Créneau now runs on Mac, Windows and Linux",
+        "Wide windows and tablets get a roomier layout"
+      ]
+    },
+    {
+      "build": 20,
+      "notes": [
+        "Widgets update reliably and no longer freeze the app",
+        "Widgets fit long names, several accounts and large text"
+      ]
+    },
+    {
+      "build": 19,
+      "notes": [
+        "New download link for sharing the app: creneau-app.github.io"
+      ]
+    },
+    {
+      "build": 18,
+      "notes": [
+        "The check-in QR widget now follows dark mode"
+      ]
+    },
+    {
+      "build": 17,
+      "notes": [
+        "The check-in QR now matches the official Campus+ app, with bigger dots"
+      ]
+    },
+    {
+      "build": 16,
+      "notes": [
+        "New check-in QR in the Campus+ style, on a ticket that follows dark mode",
+        "The whole QR code always fits the screen, with your booking number under it"
+      ]
+    },
+    {
+      "build": 15,
+      "notes": [
+        "The Bookings widget shows how many bookings each account has left"
+      ]
+    },
+    {
+      "build": 14,
+      "notes": [
+        "Home-screen widgets count bookings on all your accounts and show each account's badge without cutting text"
+      ]
+    },
+    {
+      "build": 13,
+      "notes": [
+        "New app icon",
+        "Several accounts on one phone: switch in Profile, see all bookings together, pick who books with \"Book as\"",
+        "Share with friends from Profile: a QR code and a link to download the app",
+        "Updates can't be swiped away mid-download, and you can cancel them"
+      ]
+    }
+  ]
+}
